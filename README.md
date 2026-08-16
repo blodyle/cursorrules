@@ -1,10 +1,12 @@
+
+
 # CursorRules
 
 Project rules structure for Cursor AI. Visit our [landing page](https://blodyle.github.io/cursorrules) for a detailed guide.
 
 ## Quick Start
 
-1. Create the rules directory structure:
+1. Create the rules directory structure at the project root:
 ```bash
 mkdir -p .cursor/rules/
 ```
